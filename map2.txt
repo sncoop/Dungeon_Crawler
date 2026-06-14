@@ -1,0 +1,9 @@
+size: 7
+start: 3 3
+   E   T   E   E    T
+   T   E   T   T    E
+   E   E   E   M    T
+   M   T   E   E    E
+   E   M   T   E    M
+   E   E   E   M    M
+   T   T   M   E    E

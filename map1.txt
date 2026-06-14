@@ -1,0 +1,7 @@
+size: 5
+start: 2 2
+   T   M   E   E    T
+   T   E   M   T    M
+   E   E   E   E    T
+   M   T   T   E    E
+   E   M   T   E    M
